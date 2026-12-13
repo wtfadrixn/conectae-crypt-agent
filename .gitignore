@@ -1,0 +1,29 @@
+# Binários e artefatos de build
+/bin/
+/dist/
+/tools/
+/crypt-agent
+/crypt-agent.exe
+/SHA256SUMS.txt
+*.exe
+*.msi
+
+# Arquivos de trabalho gerados pela aplicação
+/colocar-aqui/
+/descriptografar/
+/resultado/
+/processados/
+chave.txt
+*.age
+.conectae-*.part
+
+# Ambiente e editores
+.env
+.env.*
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

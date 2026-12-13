@@ -1,0 +1,12 @@
+{
+  "name": "conectae-crypt-agent",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Conectaê Crypt Agent (Go). O package.json é só um atalho: as dependências reais são do Go.",
+  "scripts": {
+    "postinstall": "go mod tidy",
+    "start": "go run ./cmd/crypt-agent",
+    "build": "go build -o bin/crypt-agent ./cmd/crypt-agent",
+    "test": "go test ./..."
+  }
+}
